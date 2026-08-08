@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>نووا | گالری موبایل پریمیوم — NOVA Mobile Gallery</title>
+<meta name="description" content="نووا گالری تخصصی موبایل‌های پریمیوم. ما تلفن نمی‌فروشیم، آثار هنری تکنولوژی را کیوریت می‌کنیم. آیفون، سامسونگ، پیکسل، ناتینگ با گارانتی طلایی و سرویس وایت‌گلاو." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@500;600;700&family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-logo"><span class="logo-fa">نووا</span><span class="logo-en">NOVA</span></div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    <div class="preloader-num">۰٪</div>
+  </div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor" class="cursor"><span>نمایش</span></div>
+
+<!-- NAV -->
+<nav id="nav" class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="nav-logo-fa">نووا</span>
+      <span class="nav-logo-en">NOVA / 2024—</span>
+    </div>
+    <div class="nav-links">
+      <a href="#collection" class="nav-link">کلکسیون</a>
+      <a href="#story" class="nav-link">فلسفه ما</a>
+      <a href="#services" class="nav-link">سرویس طلایی</a>
+      <a href="#showroom" class="nav-link">شوروم</a>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-cart"><span class="cart-dot"></span> سبد (۰)</button>
+      <button class="btn-pill btn-dark nav-cta magnetic">مشاوره تخصصی</button>
+      <button id="menuToggle" class="menu-toggle"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-line"></div>
+</nav>
+
+<div id="mobileMenu" class="mobile-menu">
+  <div class="mobile-menu-links">
+    <a href="#collection">کلکسیون</a>
+    <a href="#story">فلسفه ما</a>
+    <a href="#services">خدمات</a>
+    <a href="#showroom">شوروم هامبورگ / تهران</a>
+  </div>
+  <div class="mobile-menu-bottom">
+    <p>studio@nova.gallery<br>+49 40 123 4567</p>
+    <div class="mobile-social">اینستاگرام / تلگرام / لینکدین</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid-lines"><span></span><span></span><span></span></div>
+  <div class="container hero-container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        <span>موجودی محدود — سری تیتانیوم ۲۰۲۴</span>
+        <span class="eyebrow-en">AVAILABLE NOW</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line1">تلفن همراه،</span>
+        <span class="line2">فقط یک ابزار <i>نیست.</i></span>
+        <span class="line3">یک اثر هنری</span>
+        <span class="line4">در دستان شماست.</span>
+      </h1>
+      <p class="hero-desc">
+        ما در <strong>نووا</strong> تلفن نمی‌فروشیم. ما آثار مهندسی را کیوریت می‌کنیم، آن‌ها را با وسواس تست می‌کنیم و با سرویس وایت‌گلاو تقدیم می‌کنیم. برای کسانی که جزئیات برایشان همه‌چیز است.
+      </p>
+      <div class="hero-ctas">
+        <button class="btn-pill btn-accent magnetic hero-btn-main">
+          <span>مشاهده کلکسیون</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10H15M15 10L11 6M15 10L11 14" stroke="currentColor" stroke-width="1.2"/></svg>
+        </button>
+        <button class="btn-pill btn-outline magnetic">
+          <span class="play-icon">▶</span> تور مجازی شوروم
+        </button>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item"><span class="meta-num">+۱۲۴۹</span><span class="meta-label">کلاینت وفادار</span></div>
+        <div class="meta-sep"></div>
+        <div class="meta-item"><span class="meta-num">٪۱۰۰</span><span class="meta-label">اصالت گارانتی‌شده</span></div>
+        <div class="meta-sep"></div>
+        <div class="meta-item"><span class="meta-num">۲۴ساعت</span><span class="meta-label">تحویل وایت‌گلاو</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-phone-wrap">
+        <div class="hero-glow"></div>
+        <div class="hero-circle"></div>
+        <img src="images/hero-phone.png" alt="آیفون تیتانیوم" class="hero-phone" id="heroPhone" />
+        <div class="float-card card-1">
+          <span class="fc-label">متریال</span><span class="fc-value">تیتانیوم گرید ۵</span>
+        </div>
+        <div class="float-card card-2">
+          <div class="fc-icon">◍</div><span class="fc-label">امتیاز نووا</span><span class="fc-value">۹.۸ / ۱۰</span>
+        </div>
+        <div class="float-card card-3">
+          <span class="fc-price">از ۸۹.۵۰۰.۰۰۰ تومان</span><span class="fc-sub">گارانتی طلایی نووا • ۲۴ ماه</span>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div><span>اسکرول کنید</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-inner">
+    <span>iPhone 15 Pro — Titanium Craft</span><span class="dot-divider">•</span>
+    <span>Samsung Galaxy S24 Ultra</span><span class="dot-divider">•</span>
+    <span>Nothing Phone (2) — Transparent Soul</span><span class="dot-divider">•</span>
+    <span>Pixel 8 Pro — AI Native</span><span class="dot-divider">•</span>
+    <span>Z Flip 5 — Sculpture</span><span class="dot-divider">•</span>
+    <span>iPhone 15 Pro — Titanium Craft</span><span class="dot-divider">•</span>
+    <span>Samsung Galaxy S24 Ultra</span><span class="dot-divider">•</span>
+    <span>Nothing Phone (2)</span><span class="dot-divider">•</span>
+  </div>
+</div>
+
+<!-- COLLECTION -->
+<section id="collection" class="collection">
+  <div class="container">
+    <div class="section-head">
+      <div class="sh-left">
+        <span class="section-num">(۰۱) / کلکسیون</span>
+        <h2 class="section-title">کیوریت‌شده،<br>نه انبارشده.</h2>
+      </div>
+      <div class="sh-right">
+        <p>هر دستگاه ۴۷ مرحله بازرسی را طی می‌کند. فقط ۲۳٪ از دستگاه‌های ورودی تایید نهایی نووا را دریافت می‌کنند. این وسواس، تفاوت را می‌سازد.</p>
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">همه</button>
+          <button class="filter-tab" data-filter="apple">Apple</button>
+          <button class="filter-tab" data-filter="samsung">Samsung</button>
+          <button class="filter-tab" data-filter="craft">Craft Edition</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- Product 1 -->
+      <article class="product-card" data-brand="apple" data-tilt>
+        <div class="pc-top"><span class="pc-badge hot">داغ</span><span class="pc-badge">موجود در شوروم</span><span class="pc-num">۰۱</span></div>
+        <div class="pc-image"><img src="images/products/iphone-15-pro.png" alt="iPhone 15 Pro" loading="lazy" /><div class="pc-hover-info"><span>نمایش مشخصات کامل</span></div></div>
+        <div class="pc-info">
+          <div class="pc-name-row"><h3>iPhone 15 Pro Max</h3><span class="pc-edition">Natural Titanium</span></div>
+          <p class="pc-desc">تیتانیوم هوافضا، کناره‌های خمیده دست‌ساز، قوی‌ترین چیپ موبایل تاریخ.</p>
+          <div class="pc-specs"><span>A17 Pro</span><span>۱ ترابایت</span><span>Action Button</span></div>
+          <div class="pc-bottom"><span class="pc-price">۹۸.۹۰۰.۰۰۰ <small>تومان</small></span><button class="btn-icon magnetic">+</button></div>
+        </div>
+      </article>
+      <!-- Product 2 -->
+      <article class="product-card" data-brand="samsung" data-tilt>
+        <div class="pc-top"><span class="pc-badge">انحصاری نووا</span><span class="pc-num">۰۲</span></div>
+        <div class="pc-image"><img src="images/products/s24-ultra.png" alt="S24 Ultra" loading="lazy" /><div class="pc-hover-info"><span>نمایش مشخصات کامل</span></div></div>
+        <div class="pc-info">
+          <div class="pc-name-row"><h3>Galaxy S24 Ultra</h3><span class="pc-edition">Titanium Gray</span></div>
+          <p class="pc-desc">زوم ۱۰۰x با لنز پریسکوپ، قلم S Pen تیتانیومی، هوش مصنوعی Galaxy AI.</p>
+          <div class="pc-specs"><span>۲۰۰MP</span><span>۵۱۲GB</span><span>AI Native</span></div>
+          <div class="pc-bottom"><span class="pc-price">۸۹.۵۰۰.۰۰۰ <small>تومان</small></span><button class="btn-icon magnetic">+</button></div>
+        </div>
+      </article>
+      <!-- Product 3 -->
+      <article class="product-card" data-brand="craft" data-tilt>
+        <div class="pc-top"><span class="pc-badge craft-badge">Craft</span><span class="pc-num">۰۳</span></div>
+        <div class="pc-image"><img src="images/products/nothing-phone.png" alt="Nothing Phone" loading="lazy" /><div class="pc-hover-info"><span>نمایش مشخصات کامل</span></div></div>
+        <div class="pc-info">
+          <div class="pc-name-row"><h3>Nothing Phone (2)</h3><span class="pc-edition">Glyph Edition</span></div>
+          <p class="pc-desc">طراحی شفاف آیکونیک، رابطه کاربری مینیمال، برای کسانی که متفاوت فکر می‌کنند.</p>
+          <div class="pc-specs"><span>Glyph Interface</span><span>۴۵W</span><span>Nothing OS 2.5</span></div>
+          <div class="pc-bottom"><span class="pc-price">۳۴.۲۰۰.۰۰۰ <small>تومان</small></span><button class="btn-icon magnetic">+</button></div>
+        </div>
+      </article>
+      <!-- Product 4 -->
+      <article class="product-card" data-brand="craft" data-tilt>
+        <div class="pc-top"><span class="pc-badge">جدید</span><span class="pc-num">۰۴</span></div>
+        <div class="pc-image"><img src="images/products/pixel-8-pro.png" alt="Pixel 8 Pro" loading="lazy" /><div class="pc-hover-info"><span>نمایش مشخصات کامل</span></div></div>
+        <div class="pc-info">
+          <div class="pc-name-row"><h3>Pixel 8 Pro</h3><span class="pc-edition">Porcelain • AI First</span></div>
+          <p class="pc-desc">بهترین عکاسی محاسباتی، Magic Eraser و Video Boost، هفت سال آپدیت.</p>
+          <div class="pc-specs"><span>Tensor G3</span><span>Best Take</span><span>۷ سال آپدیت</span></div>
+          <div class="pc-bottom"><span class="pc-price">۵۲.۸۰۰.۰۰۰ <small>تومان</small></span><button class="btn-icon magnetic">+</button></div>
+        </div>
+      </article>
+      <!-- Product 5 -->
+      <article class="product-card featured-card" data-brand="samsung" data-tilt>
+        <div class="pc-featured-label">انتخاب سردبیر • Editor's Pick</div>
+        <div class="pc-top"><span class="pc-badge">Limited 25 Units</span><span class="pc-num">۰۵</span></div>
+        <div class="pc-image"><img src="images/products/z-flip.png" alt="Z Flip 5" loading="lazy" /><div class="pc-hover-info"><span>نمایش مشخصات کامل</span></div></div>
+        <div class="pc-info">
+          <div class="pc-name-row"><h3>Galaxy Z Flip 5</h3><span class="pc-edition">Retro Cream • Maison Edition</span></div>
+          <p class="pc-desc">کوچکترین مجسمه تاشو. وقتی بسته است، یک آینه است. وقتی باز است، یک استودیو.</p>
+          <div class="pc-specs"><span>Flex Window 3.4"</span><span>طراحی Maison Margiela</span></div>
+          <div class="pc-bottom"><span class="pc-price">۶۷.۰۰۰.۰۰۰ <small>تومان</small></span><button class="btn-icon magnetic">+</button></div>
+        </div>
+      </article>
+      <!-- Product 6 - Craft Detail as Product -->
+      <article class="product-card dark-card" data-brand="apple" data-tilt>
+        <div class="pc-top"><span class="pc-badge">سرویس حکاکی</span><span class="pc-num">۰۶</span></div>
+        <div class="pc-image"><img src="images/craft-detail.jpg" alt="Craft Detail" loading="lazy" /><div class="pc-hover-info"><span>شخصی‌سازی اختصاصی</span></div></div>
+        <div class="pc-info dark">
+          <div class="pc-name-row"><h3>Personal Engraving</h3><span class="pc-edition">حکاکی لیزری میکرو</span></div>
+          <p class="pc-desc">نام شما، لوگوی شما، یا یک جمله کوتاه روی فریم تیتانیومی حک می‌شود. تا ۰.۰۲ میلیمتر دقت.</p>
+          <div class="pc-specs"><span>تیتانیوم</span><span>لیزر فیبر</span><span>ماندگاری ابدی</span></div>
+          <div class="pc-bottom"><span class="pc-price">+ ۱.۹۰۰.۰۰۰ <small>تومان</small></span><button class="btn-icon magnetic">+</button></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="collection-footer">
+      <p>موجودی به صورت زنده بروزرسانی می‌شود. هر دستگاه با شناسنامه اصالت نووا و جعبه چوبی دست‌ساز ارسال می‌شود.</p>
+      <a href="#" class="link-arrow">مشاهده آرشیو کامل (۳۲ دستگاه) <span>↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- STORY / EDITORIAL -->
+<section id="story" class="story">
+  <div class="story-dark">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-images">
+          <div class="story-img-main"><img src="images/showroom.jpg" alt="شوروم نووا" /></div>
+          <div class="story-img-sub"><img src="images/craft-detail.jpg" alt="جزئیات" /><div class="story-badge">۴۷ مرحله بازرسی<br>قبل از تحویل</div></div>
+        </div>
+        <div class="story-content">
+          <span class="section-num light">(۰۲) / چرا نووا</span>
+          <h2 class="story-title">ما فروشنده نیستیم.<br>ما <span>نگهبان کیفیت</span> هستیم.</h2>
+          <div class="story-text">
+            <p>در جهانی که همه سریع‌تر می‌فروشند، ما آهسته‌تر انتخاب می‌کنیم. نووا در سال ۲۰۲۱ در هامبورگ با یک میز، یک ذره‌بین و یک ایده متولد شد: تلفن همراه می‌تواند به اندازه یک ساعت سوئیسی ارزشمند باشد — اگر درست انتخاب شود، درست تست شود و درست ارائه شود.</p>
+            <p>امروز ۴ شعبه داریم، اما هنوز هم هر گوشی را خودمان با دست باز می‌کنیم. باتری را تست می‌کنیم، پیکسل‌ها را می‌شماریم، صدای ویبره را گوش می‌دهیم. وسواس؟ شاید. اما مشتریان ما همین را می‌خواهند.</p>
+          </div>
+          <div class="story-stats">
+            <div><strong>۹۸.۴٪</strong><span>NPS رضایت مشتری</span></div>
+            <div><strong>۰</strong><span>گوشی مرجوعی در ۲۰۲۳</span></div>
+            <div><strong>۴۷</strong><span>تست اختصاصی نووا</span></div>
+          </div>
+          <blockquote class="story-quote">“تکنولوژی زمانی لوکس می‌شود که نامرئی شود و فقط تجربه بماند.” — لنا میر، بنیان‌گذار</blockquote>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="story-light">
+    <div class="container">
+      <div class="compare-head">
+        <h3>مقایسه زنده — تفاوت را در اعداد ببینید</h3>
+        <p>دستگاه مورد نظر را انتخاب کنید، جزئیات مهندسی را مقایسه کنید.</p>
+      </div>
+      <div class="compare-ui" id="compareUI">
+        <div class="compare-selector">
+          <button class="comp-btn active" data-phone="iphone"><img src="images/products/iphone-15-pro.png" alt="" /> iPhone 15 Pro</button>
+          <button class="comp-btn" data-phone="s24"><img src="images/products/s24-ultra.png" alt="" /> S24 Ultra</button>
+          <button class="comp-btn" data-phone="pixel"><img src="images/products/pixel-8-pro.png" alt="" /> Pixel 8 Pro</button>
+        </div>
+        <div class="compare-display">
+          <div class="comp-bars">
+            <div class="comp-bar"><span class="cb-label">قدرت پردازش</span><div class="cb-track"><div class="cb-fill" data-v="96" style="width:96%"></div></div><span class="cb-val">۹.۶/۱۰</span></div>
+            <div class="comp-bar"><span class="cb-label">کیفیت ساخت</span><div class="cb-track"><div class="cb-fill" data-v="98" style="width:98%"></div></div><span class="cb-val">۹.۸/۱۰</span></div>
+            <div class="comp-bar"><span class="cb-label">دوربین در نور کم</span><div class="cb-track"><div class="cb-fill" data-v="94" style="width:94%"></div></div><span class="cb-val">۹.۴/۱۰</span></div>
+            <div class="comp-bar"><span class="cb-label">ارزش در طول زمان</span><div class="cb-track"><div class="cb-fill" data-v="92" style="width:92%"></div></div><span class="cb-val">۹.۲/۱۰</span></div>
+          </div>
+          <div class="comp-visual"><img id="compareImg" src="images/products/iphone-15-pro.png" alt="" /><div class="comp-price-box"><span id="comparePrice">۹۸.۹M</span><small>شروع قیمت</small></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <div class="container">
+    <div class="services-head">
+      <span class="section-num">(۰۳) / سرویس طلایی</span>
+      <h2>چیزی فراتر از خرید.<br>یک تجربه عضویت.</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card sc-dark">
+        <div class="sc-icon">◐</div>
+        <h3>گارانتی طلایی نووا<br>۲۴ ماه واقعی</h3>
+        <p>نه گارانتی کاغذی. تعویض دستگاه در محل، بدون سوال، شامل ضربه، آب و باتری. یک تماس، فردا جلوی در شما.</p>
+        <ul><li>پوشش سقوط تا ۲ متر</li><li>تعویض باتری رایگان سال دوم</li><li>پشتیبانی واتس‌اپ ۲۴/۷</li></ul>
+        <div class="sc-num">۰۱</div>
+      </div>
+      <div class="service-card">
+        <div class="sc-icon">⬙</div>
+        <h3>تحویل وایت‌گلاو<br>در هامبورگ و تهران</h3>
+        <p>سفیر نووا شخصا دستگاه را تنظیم‌شده، با اپل آیدی/گوگل شما، در جعبه چوبی گردو تحویل می‌دهد و ۴۵ دقیقه آموزش می‌دهد.</p>
+        <ul><li>ست‌آپ کامل قبل از تحویل</li><li>جعبه چوبی دست‌ساز ماندگار</li><li>رازداری کامل، بدون برچسب</li></ul>
+        <div class="sc-num">۰۲</div>
+      </div>
+      <div class="service-card">
+        <div class="sc-icon">✦</div>
+        <h3>شخصی‌سازی<br>حکاکی و کاستوم</h3>
+        <p>از حکاکی لیزری تا پوسته چرم Horween و حتی رنگ سفارشی فریم. دستگاه شما باید اثر انگشت شما را داشته باشد.</p>
+        <ul><li>حکاکی میکرو ۰.۰۲mm</li><li>چرم اصیل ایتالیایی</li><li>رنگ‌آمیزی PVD کوره‌ای</li></ul>
+        <div class="sc-num">۰۳</div>
+      </div>
+      <div class="service-card sc-accent">
+        <div class="sc-icon">◎</div>
+        <h3>بازخرید تضمینی<br>تا ۸۵٪ ارزش</h3>
+        <p>نووا دستگاه شما را تا ۱۸ ماه بعد با ۸۵٪ قیمت خرید، بازخرید می‌کند. چون به کیفیتی که می‌فروشیم ایمان داریم.</p>
+        <ul><li>تست سلامت لحظه‌ای</li><li>تسویه در همان روز</li><li>ارتقا بدون هزینه پنهان</li></ul>
+        <div class="sc-num">۰۴</div>
+        <a href="#" class="sc-cta">شرایط بازخرید ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWROOM -->
+<section id="showroom" class="showroom">
+  <div class="showroom-inner">
+    <div class="showroom-map">
+      <img src="images/showroom.jpg" alt="شوروم" />
+      <div class="map-pins">
+        <div class="pin pin-hh active"><span class="pin-dot"></span><span class="pin-label">هامبورگ • Neuer Wall 45</span></div>
+        <div class="pin pin-thr"><span class="pin-dot"></span><span class="pin-label">تهران • فرشته، خیابان فیاضی</span></div>
+      </div>
+    </div>
+    <div class="showroom-info">
+      <span class="section-num light">(۰۴) / شوروم‌ها</span>
+      <h2>بیایید، لمس کنید،<br>مقایسه کنید.</h2>
+      <p>شوروم‌های ما فروشگاه نیستند، آپارتمان هستند. با وقت قبلی، بدون شلوغی، با قهوه تخصصی و نور شمالی. شما و یک متخصص.</p>
+      <div class="showroom-locs">
+        <div class="loc-card">
+          <h4>هامبورگ — Flagship</h4>
+          <p>Neuer Wall 45, 20354 Hamburg<br>سه‌شنبه تا شنبه، ۱۱ تا ۱۹<br><a href="tel:+49401234567">+49 40 123 4567</a></p>
+        </div>
+        <div class="loc-card">
+          <h4>تهران — Atelier</h4>
+          <p>فرشته، خیابان فیاضی، کوچه لادن<br>شنبه تا پنجشنبه، ۱۰ تا ۲۰<br><a href="tel:+982187654321">+98 21 8765 4321</a></p>
+        </div>
+      </div>
+      <button class="btn-pill btn-light magnetic">رزرو وقت ملاقات خصوصی</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS / TESTIMONIALS -->
+<section class="press">
+  <div class="container">
+    <div class="press-top"><span>دیده‌شده در</span><div class="press-logos"><span>WIRED</span><span>GQ DE</span><span>DIGIATO</span><span>PEYDAK MAG</span><span>HAYAT</span></div></div>
+    <div class="testimonial">
+      <div class="t-quote">“نووا تنها جایی بود که واقعا فهمید من دنبال چه هستم: نه فقط گوشی، بلکه آرامش خیال. سه ساله مشتری‌شان هستم.”</div>
+      <div class="t-author"><img src="images/craft-detail.jpg" alt="" /><div><strong>سارا عمرانی</strong><span>معمار، هامبورگ — ۳ دستگاه</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-inner">
+      <div class="final-bg-text">NOVA</div>
+      <h2>آماده‌اید اثر هنری<br>بعدی خود را انتخاب کنید؟</h2>
+      <p>همین امروز با یک متخصص صحبت کنید. ۱۵ دقیقه مشاوره رایگان، بدون تعهد به خرید.</p>
+      <div class="final-btns">
+        <button class="btn-pill btn-accent magnetic large">شروع مشاوره — رایگان</button>
+        <span class="final-note">پاسخ در کمتر از ۲ ساعت • واتس‌اپ یا تماس</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">نووا<br><span>NOVA GALLERY</span></div>
+        <p>گالری موبایل پریمیوم از ۲۰۲۱. هامبورگ • تهران. ما آثار تکنولوژی را کیوریت می‌کنیم.</p>
+        <div class="footer-newsletter">
+          <input type="email" placeholder="ایمیل شما برای لیست خصوصی" />
+          <button class="btn-pill btn-dark small">عضویت</button>
+        </div>
+      </div>
+      <div class="footer-col"><h5>کلکسیون</h5><a href="#">iPhone</a><a href="#">Samsung Galaxy</a><a href="#">Pixel / Nothing</a><a href="#">Craft Edition</a><a href="#">آرشیو فروخته‌شده</a></div>
+      <div class="footer-col"><h5>خدمات</h5><a href="#">گارانتی طلایی</a><a href="#">تحویل وایت‌گلاو</a><a href="#">حکاکی اختصاصی</a><a href="#">بازخرید</a><a href="#">تعمیرات لابراتوار</a></div>
+      <div class="footer-col"><h5>استودیو</h5><a href="#">داستان ما</a><a href="#">فرآیند ۴۷ مرحله‌ای</a><a href="#">شوروم‌ها</a><a href="#">مشاغل</a><a href="#">تماس</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© ۲۰۲۴ نووا گالری. همه حقوق محفوظ است. ساخته‌شده با وسواس در هامبورگ.</span>
+      <span class="footer-en">Crafted with obsession. No compromise.</span>
+      <div class="footer-links"><a href="#">حریم خصوصی</a><a href="#">قوانین</a><a href="#">Impressum</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
